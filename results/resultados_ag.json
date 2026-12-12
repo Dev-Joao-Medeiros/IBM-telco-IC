@@ -1,0 +1,105 @@
+{
+  "fonte": "data/telco_churn.csv",
+  "semente": 42,
+  "treino": 5634,
+  "teste": 1409,
+  "dummy": {
+    "Acuracia": 0.7346,
+    "Precisao": 0.0,
+    "Recall": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "FNR": 1.0,
+    "AUC": 0.5
+  },
+  "modelos": {
+    "KNN": {
+      "genoma_ag": {
+        "k": 47,
+        "pesos": "uniform",
+        "p": 1,
+        "amostragem": "sub"
+      },
+      "f1_cv_ag": 0.607,
+      "f1_cv_ag_desvio": 0.0134,
+      "avaliacoes_ag": 33,
+      "tempo_busca_ag_s": 17.17,
+      "genoma_aleatorio": {
+        "k": 27,
+        "pesos": "uniform",
+        "p": 1,
+        "amostragem": "sub"
+      },
+      "f1_cv_aleatorio": 0.609,
+      "teste": {
+        "Acuracia": 0.7211,
+        "Precisao": 0.4848,
+        "Recall": 0.8075,
+        "F1": 0.6058,
+        "FPR": 0.3101,
+        "FNR": 0.1925,
+        "AUC": 0.8332
+      }
+    },
+    "Arvore": {
+      "genoma_ag": {
+        "criterio": "entropy",
+        "profundidade": 5,
+        "min_folha": 19,
+        "min_divisao": 4,
+        "amostragem": "sub"
+      },
+      "f1_cv_ag": 0.622,
+      "f1_cv_ag_desvio": 0.0153,
+      "avaliacoes_ag": 44,
+      "tempo_busca_ag_s": 17.87,
+      "genoma_aleatorio": {
+        "criterio": "gini",
+        "profundidade": 3,
+        "min_folha": 3,
+        "min_divisao": 15,
+        "amostragem": "sobre"
+      },
+      "f1_cv_aleatorio": 0.6194,
+      "teste": {
+        "Acuracia": 0.7424,
+        "Precisao": 0.5102,
+        "Recall": 0.738,
+        "F1": 0.6033,
+        "FPR": 0.256,
+        "FNR": 0.262,
+        "AUC": 0.8293
+      }
+    },
+    "ArvoreAleatoria": {
+      "genoma_ag": {
+        "n_arvores": 69,
+        "profundidade": 18,
+        "min_folha": 9,
+        "max_atributos": "log2",
+        "amostragem": "sobre"
+      },
+      "f1_cv_ag": 0.6362,
+      "f1_cv_ag_desvio": 0.0185,
+      "avaliacoes_ag": 32,
+      "tempo_busca_ag_s": 57.15,
+      "genoma_aleatorio": {
+        "n_arvores": 59,
+        "profundidade": 9,
+        "min_folha": 4,
+        "max_atributos": "sqrt",
+        "amostragem": "sobre"
+      },
+      "f1_cv_aleatorio": 0.6366,
+      "teste": {
+        "Acuracia": 0.7615,
+        "Precisao": 0.5351,
+        "Recall": 0.7754,
+        "F1": 0.6332,
+        "FPR": 0.2435,
+        "FNR": 0.2246,
+        "AUC": 0.8393
+      }
+    }
+  }
+}
