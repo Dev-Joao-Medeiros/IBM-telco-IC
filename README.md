@@ -132,10 +132,10 @@ Ao executar todas as células, o notebook:
 
 ## Autores
 
-- João Manoel Medeiros Matos (Quem realmente fez)
-- Vitorio Augusto cunha (Deu uma ajudadinha)
-- Allisson Hiaggo da Silva Ferreira (ajudou um pouquinho)
-- Éfran Santos Sousa (nem devia tá com o nome aqui)
+- João Manoel Medeiros Matos
+- Vitorio Augusto Cunha 
+- Allisson Hiaggo da Silva Ferreira 
+- Éfran Santos Sousa
 
 ## Limitações
 
