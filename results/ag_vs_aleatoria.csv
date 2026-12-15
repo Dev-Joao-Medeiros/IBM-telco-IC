@@ -1,5 +1,5 @@
 ﻿Modelo,F1 CV (AG),F1 CV (aleatória),Diferença,Avaliações,Tempo AG (s),Tempo aleatória (s)
-KNN,0.6071,0.6089,-0.0017,33,37.88,36.57
-Arvore,0.622,0.6194,0.0026,44,22.89,23.72
-ArvoreAleatoria,0.6362,0.6366,-0.0004,32,72.04,84.0
-RegressaoLogistica,0.6257,0.6257,0.0,18,13.85,11.39
+KNN,0.6071,0.6089,-0.0017,33,32.58,50.31
+Arvore,0.622,0.6194,0.0026,44,19.42,40.23
+ArvoreAleatoria,0.6362,0.6366,-0.0004,32,74.42,220.0
+RegressaoLogistica,0.6257,0.6257,0.0,18,14.35,17.42

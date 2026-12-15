@@ -23,7 +23,7 @@
       "f1_cv": 0.6071363623786784,
       "f1_cv_desvio": 0.013690960877034456,
       "avaliacoes": 33,
-      "tempo_busca_s": 37.88,
+      "tempo_busca_s": 32.58,
       "historico": {
         "melhor": [
           0.6071363623786784,
@@ -50,7 +50,7 @@
       },
       "f1_cv_aleatorio": 0.6088836124476178,
       "f1_cv_aleatorio_desvio": 0.012490820618193302,
-      "tempo_aleatorio_s": 36.57,
+      "tempo_aleatorio_s": 50.31,
       "metricas_cv_baseline": {
         "F1": 0.6071363623786784,
         "Precisao": 0.47671338341121555,
@@ -125,7 +125,7 @@
       "f1_cv": 0.6219507868688117,
       "f1_cv_desvio": 0.015328082891227451,
       "avaliacoes": 44,
-      "tempo_busca_s": 22.89,
+      "tempo_busca_s": 19.42,
       "historico": {
         "melhor": [
           0.6138442460055704,
@@ -153,7 +153,7 @@
       },
       "f1_cv_aleatorio": 0.6193539721212385,
       "f1_cv_aleatorio_desvio": 0.018193840526561946,
-      "tempo_aleatorio_s": 23.72,
+      "tempo_aleatorio_s": 40.23,
       "metricas_cv_baseline": {
         "F1": 0.6219507868688117,
         "Precisao": 0.5087977989001795,
@@ -229,7 +229,7 @@
       "f1_cv": 0.636157736720111,
       "f1_cv_desvio": 0.018537470177223198,
       "avaliacoes": 32,
-      "tempo_busca_s": 72.04,
+      "tempo_busca_s": 74.42,
       "historico": {
         "melhor": [
           0.630289696655498,
@@ -257,7 +257,7 @@
       },
       "f1_cv_aleatorio": 0.6365654196776719,
       "f1_cv_aleatorio_desvio": 0.01294061523708387,
-      "tempo_aleatorio_s": 84.0,
+      "tempo_aleatorio_s": 220.0,
       "metricas_cv_baseline": {
         "F1": 0.636157736720111,
         "Precisao": 0.5432486206030139,
@@ -331,7 +331,7 @@
       "f1_cv": 0.6257036823435127,
       "f1_cv_desvio": 0.01913756340038653,
       "avaliacoes": 18,
-      "tempo_busca_s": 13.85,
+      "tempo_busca_s": 14.35,
       "historico": {
         "melhor": [
           0.6257036823435127,
@@ -357,7 +357,7 @@
       },
       "f1_cv_aleatorio": 0.6257036823435127,
       "f1_cv_aleatorio_desvio": 0.01913756340038653,
-      "tempo_aleatorio_s": 11.39,
+      "tempo_aleatorio_s": 17.42,
       "metricas_cv_baseline": {
         "F1": 0.6257036823435127,
         "Precisao": 0.5146193293510357,
