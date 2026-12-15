@@ -3,7 +3,9 @@
 Base: IBM Telco Customer Churn, 7.043 clientes. Treino 5.634, teste 1.409 (semente 42).
 Alvo: cancelamento (`Churn`), 26,5% de positivos. Busca de hiperparâmetros só no treino, com 5 dobras.
 
-## Teste dos quatro modelos
+> Estes números são da execução anterior, antes de XGBoost e LightGBM serem adicionados. Reexecute o notebook para obter a comparação atualizada dos seis modelos.
+
+## Teste dos quatro modelos (execução anterior)
 
 | Modelo | Acurácia | Precisão | Recall | F1 | FPR | FNR | AUC |
 | --- | --- | --- | --- | --- | --- | --- | --- |

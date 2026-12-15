@@ -1,6 +1,8 @@
 ﻿Modelo,Acuracia,Precisao,Recall,F1,FPR,FNR,AUC,VP,FP,VN,FN,Experimento,Preprocessamento,Atributos,Contrato,Selecao,Balanceamento,Otimizacao,Threshold
 Dummy,0.7346,0.0,0.0,0.0,0.0,1.0,0.5,0,0,1035,374,Referência,—,—,—,—,—,—,0.5
 KNN,0.7111,0.4739,0.7995,0.595,0.3208,0.2005,0.8216,299,332,703,75,E6 combinado,Imputação; escala seletiva; One-Hot,Derivados,One-Hot,70,smote,AG,0.5
-Arvore,0.7424,0.5102,0.738,0.6033,0.256,0.262,0.8293,276,265,770,98,E6 combinado,Imputação; escala seletiva; One-Hot,Originais,One-Hot,70,sub,AG,0.5
-ArvoreAleatoria,0.7615,0.5351,0.7754,0.6332,0.2435,0.2246,0.8393,290,252,783,84,E6 combinado,Imputação; escala seletiva; One-Hot,Originais,One-Hot,70,sobre,AG,0.5
-RegressaoLogistica,0.7488,0.5182,0.762,0.6169,0.256,0.238,0.8357,285,265,770,89,E6 combinado,Imputação; escala seletiva; One-Hot,Derivados,One-Hot,Nenhuma,smote,AG,0.5
+Arvore,0.7544,0.5262,0.7513,0.6189,0.2444,0.2487,0.8317,281,253,782,93,E6 combinado,Imputação; escala seletiva; One-Hot,Originais,One-Hot,70,peso_classe,AG,0.5
+ArvoreAleatoria,0.7693,0.5487,0.738,0.6294,0.2193,0.262,0.8401,276,227,808,98,E6 combinado,Imputação; escala seletiva; One-Hot,Originais,One-Hot,70,peso_classe,AG,0.5
+RegressaoLogistica,0.7473,0.5164,0.7567,0.6139,0.256,0.2433,0.8358,283,265,770,91,E6 combinado,Imputação; escala seletiva; One-Hot,Derivados,One-Hot,90,smote,AG,0.5
+XGBoost,0.7459,0.5137,0.8021,0.6263,0.2744,0.1979,0.8448,300,284,751,74,E6 combinado,Imputação; escala seletiva; One-Hot,Originais,Ordinal 1/12/24,70,sobre,AG,0.5
+LightGBM,0.7509,0.5213,0.754,0.6164,0.2502,0.246,0.8345,282,259,776,92,E6 combinado,Imputação; escala seletiva; One-Hot,Originais,One-Hot,70,sobre,AG,0.5
