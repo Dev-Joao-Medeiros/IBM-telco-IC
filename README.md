@@ -133,7 +133,7 @@ Ao executar todas as células, o notebook:
 ## Autores
 
 - João Manoel Medeiros Matos
-- Vitorio Augusto Cunha 
+- Vitorio Augusto Moraes Cunha 
 - Allisson Hiaggo da Silva Ferreira 
 - Éfran Santos Sousa
 
