@@ -132,8 +132,10 @@ Ao executar todas as células, o notebook:
 
 ## Autores
 
-- Allisson Hiaggo da Silva Ferreira
-- Éfran Santos Sousa
+- João Manoel Medeiros Matos (Quem realmente fez)
+- Vitorio Augusto cunha (Deu uma ajudadinha)
+- Allisson Hiaggo da Silva Ferreira (ajudou um poquinho)
+- Éfran Santos Sousa (nem devia tá com o nome aqui)
 
 ## Limitações
 
