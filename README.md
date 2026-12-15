@@ -134,7 +134,7 @@ Ao executar todas as células, o notebook:
 
 - João Manoel Medeiros Matos (Quem realmente fez)
 - Vitorio Augusto cunha (Deu uma ajudadinha)
-- Allisson Hiaggo da Silva Ferreira (ajudou um poquinho)
+- Allisson Hiaggo da Silva Ferreira (ajudou um pouquinho)
 - Éfran Santos Sousa (nem devia tá com o nome aqui)
 
 ## Limitações
